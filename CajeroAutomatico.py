@@ -3,14 +3,14 @@
 # Autor: (sebastian vilca)
 # ===========================================
 
-saldo = 5000
-pin_correcto = "5678"
+saldo =2000
+pin_correcto = "9012"
 
 print("===================================")
-print("     BIENVENIDO AL CAJERO DE BCP")
+print("    BIENVENIDO AL CAJERO INTERBANKK")
 print("===================================")
 
-pin = input("Ingrese su calve PIN: ")
+pin = input("Ingrese PIN: ")
 
 if pin == pin_correcto:
 
